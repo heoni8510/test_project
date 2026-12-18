@@ -18,6 +18,7 @@
   },
   "homepage": "https://github.com/heoni8510/test_project#readme",
   "dependencies": {
-    "hyperframes": "^0.10.46"
+    "hyperframes": "^0.10.46",
+    "reanimate": "^1.0.0"
   }
 }
